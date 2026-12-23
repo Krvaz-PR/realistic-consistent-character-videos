@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 (2026-12-23), Krvaz-PR edition
+
+Adapted from [ai-playbooks/realistic-consistent-character-videos](https://github.com/ai-playbooks/realistic-consistent-character-videos) 1.0.0.
+
+- Prompts now load the playbook from `Krvaz-PR`.
+- New **MY SETTINGS** table at the top of `PLAYBOOK.md`, with an optional script check before generating.
+- Up to four locations, so travel stories work; Puerto Rican accent added.
+- Fixes from a live run: confirm the new image is ticked, a fallback for clearing prompt boxes, wait out the submit spinner, re-check the timeline between trims, 50-day hosting.
+
 ## 1.0.0 (2026-11-06): first release
 
 Forked from [Realistic Mini Dramas](https://github.com/ai-playbooks/realistic-mini-dramas) **1.1.1**. It keeps that package's zero-preflight, browser-only design: a short `SYSTEM_PROMPT.md` that loads the full `PLAYBOOK.md` from GitHub, the ChatGPT Full access NOTE as the first message, built-in fallback essentials, the never-stop error table, and `AGENTS.md` / `CLAUDE.md` saying "run nothing, use the browser".

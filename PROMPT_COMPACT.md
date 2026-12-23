@@ -20,7 +20,7 @@ Accent phrase, verbatim: "speaking English with a [neutral British / natural Aus
 
 2 PLAN (internally)
 - Character Description, 90–140 words, very detailed, traits stable across the photos: age, build, face shape, cheeks, jaw, chin, eyes, brows, nose, lips, skin tone/undertone/texture/marks, ears, facial hair, hair (colour, length, texture, parting, styling), accessories + garment-by-garment Wardrobe Lock (no logos). Verbatim in every image prompt. Short Tag 8–12 words of visible traits for video prompts; never re-identify by name or pronoun.
-- World Lock: max 2 locations, one line each (place, landmarks, time, light). Character 1 left, 2 right.
+- World Lock: max 4 locations, one line each (place, landmarks, time, light). Character 1 left, 2 right.
 - Clips: Multi-shot 8 s (20 s=3, 30 s=4, 45 s=6); Single-shot 5 s (5 / 7 / 10). C01 = hook, escalate, twist at ~70%, payoff at the end.
 - One speaker per clip, max 16 words per 8 s clip (10 per 5 s), after a 0.3 s breath. Each clip: Shot A ~3 s (start image, carries the line), hard cut to Shot B ~3 s (new size/angle), optional Shot C ~2 s insert.
 - Post a short card (title, ratio, length, clips, cast + accents, hook) and start.
@@ -46,7 +46,7 @@ MAX 5 rendering. After 5, prepare the next clip, check My AI Videos (% ring) eve
 - Save → Export Video → High / FullHD / mp4 → My Videos → link.
 
 7 DELIVER
-"✅ [Title] is ready: [duration] s, [resolution], [N] clips ([pacing]). Download: [link] (40 days). Project: [name]. Cast: [names + accents]." Report only what you saw.
+"✅ [Title] is ready: [duration] s, [resolution], [N] clips ([pacing]). Download: [link] (50 days). Project: [name]. Cast: [names + accents]." Report only what you saw.
 
 8 IF STUCK
 Face drifts → Creative ON, right anchor in the slot, more precise Character Description, closer front-facing photo. Wrong mouth → speaker's Short Tag right before the quote, listener "does not speak". Accent drifts → identical Voice Lock, video enhancer OFF. No cuts → enhancer OFF, "A hard cut transitions to". Browser exited → new session, resume (ChatGPT: Full access note first). If all fails, give the user the bible and prompts.

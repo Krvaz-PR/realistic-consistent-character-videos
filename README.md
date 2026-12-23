@@ -1,10 +1,12 @@
-# Realistic Consistent Character Videos: VideoExpress Workflow v1.0
+# Realistic Consistent Character Videos: VideoExpress Workflow v1.1 (Krvaz-PR edition)
 
 Attach 1–2 real photos of one or two people, write a one-line story and pick an English accent for each person. Your AI agent then builds a **fast-paced, photorealistic ~30-second video** inside [VideoExpress](https://app.videoexpress.ai/) in which **the same people stay recognizable in every shot** and speak their lines with lip sync in a steady accent. It writes the character bible, makes a character anchor portrait, generates every shot with multi-shot video prompts, **trims the dead air** on the timeline and exports an MP4.
 
 **Community page:** [Realistic Consistent Character Videos](https://community.dualup.com/@videoexpress/workflows/realistic-consistent-character-videos)
 
-Forked from [Realistic Mini Dramas](https://github.com/ai-playbooks/realistic-mini-dramas).
+Adapted from [ai-playbooks/realistic-consistent-character-videos](https://github.com/ai-playbooks/realistic-consistent-character-videos), which was itself forked from [Realistic Mini Dramas](https://github.com/ai-playbooks/realistic-mini-dramas).
+
+**Make it yours:** edit the **MY SETTINGS** table at the top of [PLAYBOOK.md](PLAYBOOK.md).
 
 ## Quick start (2 minutes)
 
@@ -29,7 +31,7 @@ There's no audit, no preflight and no approval step. The agent only comes back t
 
 | Stage | What the agent does in VideoExpress |
 |---|---|
-| Character bible | A very detailed **Character Description** per person (90–140 words: face feature by feature, skin, hair, build, plus a garment-by-garment **Wardrobe Lock**), pasted verbatim into every image prompt, and a Short Tag for video prompts; at most two locations |
+| Character bible | A very detailed **Character Description** per person (90–140 words: face feature by feature, skin, hair, build, plus a garment-by-garment **Wardrobe Lock**), pasted verbatim into every image prompt, and a Short Tag for video prompts; up to four locations |
 | Voice Lock | One voice line plus a normalized accent phrase per person (e.g. `speaking English with a natural Australian accent`), repeated word for word in every clip |
 | Reference photos | Uploaded to **Media Library → My Media → Images**, then picked into **Use Consistent Character → Reference Photo** / **Reference Photo 2** |
 | Anchor portraits | One chest-up portrait per person in the video's wardrobe, saved with **+ Consistent Character**; then **Reference Photo** = Character 1's anchor, **Reference Photo 2** = Character 2's anchor |
@@ -64,6 +66,6 @@ Paste [PROMPT_COMPACT.md](PROMPT_COMPACT.md) (the part below the line) into the 
 - **English only for now.** Accents are English accents; non-English languages aren't supported yet.
 - Each image and video generation uses your VideoExpress credits. A 30 s video is about 2 anchor portraits, 4 start images and 4 videos, plus a few retries.
 - AI video can still drift (a face shifts, the wrong mouth moves, an accent wanders). The detailed Character Description, Creative mode, the anchor portrait and the Voice Lock keep that to a minimum; the agent regenerates clearly wrong clips.
-- Exports stay in **My Videos** for 40 days.
+- Exports stay in **My Videos** for up to 50 days.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed from Realistic Mini Dramas.

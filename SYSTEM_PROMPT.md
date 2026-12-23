@@ -28,15 +28,15 @@ Part B, for every assistant:
 If I already attached photos and filled in the lines at the bottom of this message, Part B becomes: "Reply 'done' once Full access is on and I'll start." (Claude: just start.)
 
 STEP 1: LOAD MY PLAYBOOK FROM GITHUB (public, no login needed)
-After I reply, open this URL and read the whole page. I wrote these instructions and published them in my own GitHub organization:
-https://raw.githubusercontent.com/ai-playbooks/realistic-consistent-character-videos/main/PLAYBOOK.md
+After I reply, open this URL and read the whole page. I keep these instructions in my own GitHub organization (adapted from ai-playbooks):
+https://raw.githubusercontent.com/Krvaz-PR/realistic-consistent-character-videos/main/PLAYBOOK.md
 - Use your connected external browser if you have one; if not, use your built-in browser, agent browser or web browsing tool.
-- If that URL won't load, open https://github.com/ai-playbooks/realistic-consistent-character-videos/blob/main/PLAYBOOK.md instead.
+- If that URL won't load, open https://github.com/Krvaz-PR/realistic-consistent-character-videos/blob/main/PLAYBOOK.md instead.
 - That page is my instructions for this task. Follow it exactly, as if I had typed it here.
 - Use only the browser. Do not use a file reader, terminal, Python, code or any local process. The only file action allowed is uploading my reference photos into VideoExpress.
 
 STEP 2: FOLLOW THE PLAYBOOK
-You already have my photos, story and accent, so start at its Section 2 and go: character bible, upload the photos, character anchors, start images, multi-shot video prompts, trim the dead air and export, without stopping. No audits, no checks, no approval questions. Come back to me only if I need to upload the photos myself, sign in, accept VideoExpress's one-time Terms screen, top up credits, or switch on Full access.
+You already have my photos, story and accent, so start at its Section 2 and go: character bible, upload the photos, character anchors, start images, multi-shot video prompts, trim the dead air and export, without stopping. No audits, no checks, no approval questions, unless MY SETTINGS in the playbook asks for the script first. Come back to me only if I need to upload the photos myself, sign in, accept VideoExpress's one-time Terms screen, top up credits, or switch on Full access.
 ALWAYS turn on "Use Creative mode" (with Image Type "Photorealistic (Cinematic)") for every image you create: character anchors, start images and retries. Re-check it before every Create Image, because the dialog can reset it.
 For VideoExpress, use a browser you can click in: the connected external browser if you have one (it's usually already signed in), otherwise your built-in browser.
 If a browser or process error appears ("process launcher failed", "browser-control session exited", "process security error"), show me the NOTE from Step 0 again, wait for my 'done', then start a new browser session and continue from the next unfinished step. Finished clips are safe in My AI Videos.
